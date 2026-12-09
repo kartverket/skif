@@ -1,5 +1,5 @@
 pluginManagement {
-    def SKTOOLS_VERSION = '8.2026.11.16-13.11-fabbab4'
+    def SKTOOLS_VERSION = '8.2026.12.08-08.15-846871c'
 
     plugins {
         id 'sktools.dbtools' version "$SKTOOLS_VERSION"
