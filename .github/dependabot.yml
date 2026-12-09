@@ -11,7 +11,8 @@ updates:
       directory: '.github/workflows'
       schedule:
           interval: 'weekly'
-          time: '07:00'
+          day: 'monday'
+          time: '06:00'
           timezone: 'Europe/Oslo'
       cooldown:
           exclude: # ikke cooldown for interne pakker
@@ -30,8 +31,12 @@ updates:
           - github-sktools
       schedule:
           interval: "weekly"
-          time: '07:00'
+          day: "monday"
+          time: '06:00'
           timezone: 'Europe/Oslo'
+      groups:
+          gradle-patch-updates:
+              update-types: ["patch"]
       cooldown:
           exclude: # ikke cooldown for interne pakker
               - "no.kartverket.*:*"
